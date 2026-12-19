@@ -1,6 +1,0 @@
-<RCC>
-  <qresource prefix="/ObliqueShell">
-    <file alias="qmldir">/Users/theo/Documents/code/ObliqueOS/build/ObliqueShell/qmldir</file>
-  </qresource>
-</RCC>
-

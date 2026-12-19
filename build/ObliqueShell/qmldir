@@ -1,9 +1,0 @@
-module ObliqueShell
-typeinfo oblique-shell.qmltypes
-prefer :/ObliqueShell/
-Main 1.0 qml/Main.qml
-Theme 1.0 qml/Theme.qml
-GlassSurface 1.0 qml/GlassSurface.qml
-AppButton 1.0 qml/AppButton.qml
-depends QtQuick
-

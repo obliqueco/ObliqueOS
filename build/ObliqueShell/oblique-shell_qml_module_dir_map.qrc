@@ -1,6 +1,0 @@
-<RCC>
-  <qresource prefix="/">
-    <file alias="/ObliqueShell">/Users/theo/Documents/code/ObliqueOS/build/ObliqueShell</file>
-
-  </qresource>
-</RCC>

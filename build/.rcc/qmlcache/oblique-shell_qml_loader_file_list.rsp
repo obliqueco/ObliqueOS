@@ -1,8 +1,0 @@
---resource
-/Users/theo/Documents/code/ObliqueOS/build/.qt/rcc/qmake_ObliqueShell.qrc
---resource
-/Users/theo/Documents/code/ObliqueOS/build/.qt/rcc/oblique-shell_raw_qml_0.qrc
-/ObliqueShell/qml/Main.qml
-/ObliqueShell/qml/Theme.qml
-/ObliqueShell/qml/GlassSurface.qml
-/ObliqueShell/qml/AppButton.qml
