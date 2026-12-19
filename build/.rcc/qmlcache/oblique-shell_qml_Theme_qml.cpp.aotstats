@@ -1,0 +1,15 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                    ],
+                    "filePath": "/Users/theo/Documents/code/ObliqueOS/shell/qml/Theme.qml"
+                }
+            ],
+            "moduleId": "ObliqueShell(oblique-shell)"
+        }
+    ]
+}

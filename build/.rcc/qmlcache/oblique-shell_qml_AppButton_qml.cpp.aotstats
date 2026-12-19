@@ -1,0 +1,79 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 2,
+                            "column": 53,
+                            "durationMicroseconds": 0,
+                            "functionName": "accessibleName",
+                            "line": 3,
+                            "message": "Cannot access value for name text"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 135,
+                            "durationMicroseconds": 0,
+                            "functionName": "name",
+                            "line": 3,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 168,
+                            "durationMicroseconds": 0,
+                            "functionName": "role",
+                            "line": 3,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 212,
+                            "durationMicroseconds": 0,
+                            "functionName": "text",
+                            "line": 3,
+                            "message": "Cannot access value for name c"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 226,
+                            "durationMicroseconds": 0,
+                            "functionName": "color",
+                            "line": 3,
+                            "message": "Cannot load property ink from const QMetaObject."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 276,
+                            "durationMicroseconds": 0,
+                            "functionName": "horizontalAlignment",
+                            "line": 3,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 313,
+                            "durationMicroseconds": 0,
+                            "functionName": "verticalAlignment",
+                            "line": 3,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 374,
+                            "durationMicroseconds": 0,
+                            "functionName": "color",
+                            "line": 3,
+                            "message": "Cannot access value for name c"
+                        }
+                    ],
+                    "filePath": "/Users/theo/Documents/code/ObliqueOS/shell/qml/AppButton.qml"
+                }
+            ],
+            "moduleId": "ObliqueShell(oblique-shell)"
+        }
+    ]
+}

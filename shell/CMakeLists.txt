@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.21)
+project(oblique-shell LANGUAGES CXX)
+set(CMAKE_AUTOMOC ON)
+find_package(Qt6 6.5 REQUIRED COMPONENTS Quick QuickControls2)
+qt_add_executable(oblique-shell src/main.cpp)
+qt_add_qml_module(oblique-shell URI ObliqueShell VERSION 1.0 QML_FILES qml/Main.qml qml/Theme.qml qml/GlassSurface.qml qml/AppButton.qml)
+target_link_libraries(oblique-shell PRIVATE Qt6::Quick Qt6::QuickControls2)

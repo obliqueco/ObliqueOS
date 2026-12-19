@@ -1,0 +1,87 @@
+{
+    "formatRevision": 1,
+    "modules": [
+        {
+            "moduleFiles": [
+                {
+                    "entries": [
+                        {
+                            "codegenResult": 2,
+                            "column": 64,
+                            "durationMicroseconds": 0,
+                            "functionName": "flags",
+                            "line": 3,
+                            "message": "Could not find property \"flags\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 120,
+                            "durationMicroseconds": 0,
+                            "functionName": "x",
+                            "line": 3,
+                            "message": "Could not find property \"x\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 146,
+                            "durationMicroseconds": 0,
+                            "functionName": "y",
+                            "line": 3,
+                            "message": "Could not find property \"y\"."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 220,
+                            "durationMicroseconds": 0,
+                            "functionName": "fill",
+                            "line": 3,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 270,
+                            "durationMicroseconds": 0,
+                            "functionName": "centerIn",
+                            "line": 3,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 306,
+                            "durationMicroseconds": 0,
+                            "functionName": "model",
+                            "line": 3,
+                            "message": "Cannot generate efficient code for storing an array in a non-sequence type"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 411,
+                            "durationMicroseconds": 0,
+                            "functionName": "text",
+                            "line": 3,
+                            "message": "Could not find property \"text\"."
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 439,
+                            "durationMicroseconds": 0,
+                            "functionName": "accessibleName",
+                            "line": 3,
+                            "message": "Cannot access value for name modelData"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 462,
+                            "durationMicroseconds": 0,
+                            "functionName": "onClicked",
+                            "line": 3,
+                            "message": "Could not find signal \"clicked\"."
+                        }
+                    ],
+                    "filePath": "/Users/theo/Documents/code/ObliqueOS/shell/qml/Main.qml"
+                }
+            ],
+            "moduleId": "ObliqueShell(oblique-shell)"
+        }
+    ]
+}

@@ -1,0 +1,14 @@
+-I
+/Users/theo/Documents/code/ObliqueOS/build
+-I
+/Users/theo/Documents/code/ObliqueOS/build/ObliqueShell
+-I
+/Users/theo/Documents/code/ObliqueOS/build
+-I
+/opt/homebrew/share/qt/qml
+--resource
+/Users/theo/Documents/code/ObliqueOS/build/.qt/rcc/qmake_ObliqueShell.qrc
+--resource
+/Users/theo/Documents/code/ObliqueOS/build/.qt/rcc/oblique-shell_raw_qml_0.qrc
+--module
+ObliqueShell
