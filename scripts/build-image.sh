@@ -7,7 +7,7 @@ ROOTFS="$OUT/rootfs"
 IMAGE="$OUT/oblique.img"
 ARCH=${OBLIQUE_ARCH:-arm64}
 
-command -v debootstrap >/dev/null || { echo "debootstrap is required on the Linux build host" >&2; exit 1; }
+command -v debootstrap >/dev/null || { echo "build-image.sh requires a Linux build host with debootstrap" >&2; exit 2; }
 command -v qemu-img >/dev/null || { echo "qemu-img is required" >&2; exit 1; }
 
 rm -rf "$ROOTFS"
