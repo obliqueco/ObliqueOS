@@ -15,3 +15,7 @@ Run `scripts/dev.sh` from a Wayland session. It builds the shell, launches it, w
 ## Operating system image
 
 On a Linux build host, run `scripts/build-image.sh`. It creates a Debian trixie root filesystem, installs Wayfire and Qt Wayland runtime packages, installs the Oblique shell and session service, and writes `image/oblique.img`. Run it with `scripts/run-image.sh`.
+
+## License
+
+ObliqueOS is licensed under [GPL-3.0-only](LICENSE).
